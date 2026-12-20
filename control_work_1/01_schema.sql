@@ -10,7 +10,7 @@ DROP TYPE IF EXISTS element_type CASCADE;
 DROP TYPE IF EXISTS user_role_type CASCADE;
 DROP TYPE IF EXISTS order_status_type CASCADE;
 
--- Пользовательские типы ENUM
+
 CREATE TYPE element_type AS ENUM ('FIRE', 'WATER', 'AIR', 'EARTH');
 CREATE TYPE user_role_type AS ENUM ('CLIENT', 'MASTER', 'ADMIN');
 CREATE TYPE order_status_type AS ENUM ('NEW', 'IN_PROGRESS', 'COMPLETED', 'CANCELLED');
